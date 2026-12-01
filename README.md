@@ -51,7 +51,7 @@ A couple of projects from my building journey. Explore the repositories and live
 
 <br />
 
-Tools I use, technologies I've worked with, and areas I'm actively exploring.
+Tools I use :  technologies I've worked with, and areas I'm actively exploring.
 
 | Area | Technologies & tools |
 | :--- | :--- |
