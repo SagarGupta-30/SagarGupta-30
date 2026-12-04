@@ -66,7 +66,7 @@ Tools I use :  technologies I've worked with, and areas I'm actively exploring.
 
 <br />
 
-<details>
+
   <summary><b>Open-source journey & community</b></summary>
   <br />
    Google Student Ambassador 2026 — exploring Google's technology ecosystem and helping build awareness of its AI tools.
@@ -77,7 +77,7 @@ Tools I use :  technologies I've worked with, and areas I'm actively exploring.
   
   <br />
   Google Summer of Code and GirlScript Summer of Code are two distinct programs.
-</details>
+
 
 <br />
 
