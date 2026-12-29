@@ -1,39 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200" fill="none">
-  <title>Have an idea? Let&#x27;s build something meaningful.</title>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop offset="0" stop-color="#071329"/><stop offset="1" stop-color="#10345a"/></linearGradient>
-    <linearGradient id="thread" x2="1" y2="1"><stop offset="0" stop-color="#3158c1"/><stop offset="1" stop-color="#44f0ff"/></linearGradient>
-    <radialGradient id="aura"><stop stop-color="#03dbff" stop-opacity="0.33"/><stop offset="1" stop-color="#03dbff" stop-opacity="0"/></radialGradient>
-    <clipPath id="clip"><rect width="600" height="200" rx="19"/></clipPath>
-  </defs>
-  <g clip-path="url(#clip)">
-    <rect width="600" height="200" fill="url(#bg)"/>
-    <g transform="translate(535 103)" stroke="url(#thread)" opacity="0.32" stroke-width="1.3">
-      <path d="M-408 179C-131 108-40 -240 194 -66"/>
-      <path d="M-408 176C-131 101-40 -229 194 -60"/>
-      <path d="M-408 173C-131 94-40 -218 194 -54"/>
-      <path d="M-408 170C-131 87-40 -207 194 -48"/>
-      <path d="M-408 167C-131 80-40 -196 194 -42"/>
-      <path d="M-408 164C-131 73-40 -185 194 -36"/>
-      <path d="M-408 161C-131 66-40 -174 194 -30"/>
-      <path d="M-408 158C-131 59-40 -163 194 -24"/>
-      <path d="M-408 155C-131 52-40 -152 194 -18"/>
-      <path d="M-408 152C-131 45-40 -141 194 -12"/>
-      <path d="M-408 149C-131 38-40 -130 194 -6"/>
-      <path d="M-408 146C-131 31-40 -119 194 0"/>
-      <path d="M-408 143C-131 24-40 -108 194 6"/>
-      <path d="M-408 140C-131 17-40 -97 194 12"/>
-      <path d="M-408 137C-131 10-40 -86 194 18"/>
-      <path d="M-408 134C-131 3-40 -75 194 24"/>
-      <path d="M-408 131C-131 -4-40 -64 194 30"/>
-      <path d="M-408 128C-131 -11-40 -53 194 36"/>
-    </g>
-    <circle cx="535" cy="103" r="152" fill="url(#aura)"/>
-    <circle cx="535" cy="103" r="36" fill="#55ebfd"/>
-    <g transform="translate(516 84) scale(1.5833)" stroke="#071329" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></g>
-    <text x="28" y="46" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="600" font-size="21" fill="#55ebfd" letter-spacing="2.5">HAVE AN IDEA?</text>
-    <text x="27" y="106" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-weight="700" font-size="40" fill="#f4f9ff" letter-spacing="-1.3">Let&#x27;s build something</text>
-    <text x="27" y="155" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-weight="700" font-size="40" fill="#f4f9ff" letter-spacing="-1.3">meaningful.</text>
-  </g>
-  <rect x="1" y="1" width="598" height="198" rx="18" stroke="#295577" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="151" viewBox="0 0 580 151" role="img" aria-label="Email Sagar Gupta">
+<title>Email Sagar Gupta</title>
+<defs>
+<linearGradient id="foot" x2="0" y2="1"><stop stop-color="#030d06"/><stop offset="1" stop-color="#010a04"/></linearGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.22"/></pattern>
+  <filter id="glow" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="3.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}
+@media (prefers-reduced-motion:no-preference) {
+  .pulse {animation:pulse 2.4s ease-in-out infinite alternate}
+  @keyframes pulse {to {opacity:.35}}
+.heartbeat {animation:beat 5s linear infinite} @keyframes beat {to {stroke-dashoffset:-1000}}
+}
+</style>
+<rect x="1" y="1" width="578" height="149" fill="url(#foot)" rx="10" stroke="#0f7a3a" stroke-width="2"/>
+<path d="M40 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M80 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M120 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M160 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M200 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M240 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M280 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M320 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M360 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M400 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M440 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M480 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M520 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M560 2V149" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".24"/>
+<path d="M2 28H578" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".18"/>
+<path d="M2 58H578" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".18"/>
+<path d="M2 88H578" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".18"/>
+<path d="M2 118H578" stroke="#0f7a3a" stroke-width="1" fill="none" opacity=".18"/>
+<g transform="scale(0.58 1)"><path d="M1 62H114l10-17 14 46 17-72 14 54 12-11H451l10-17 14 46 17-72 14 54 12-11H768l10-17 14 46 17-72 14 54 12-11H999" stroke="#0f7a3a" stroke-width="2" fill="none" />
+<path d="M1 62H114l10-17 14 46 17-72 14 54 12-11H451l10-17 14 46 17-72 14 54 12-11H768l10-17 14 46 17-72 14 54 12-11H999" stroke="#00ff66" stroke-width="2.4" fill="none" class="heartbeat" pathLength="1000" stroke-dasharray="165 835" filter="url(#glow)"/>
+</g>
+<text x="290" y="113" font-size="20" fill="#b6ffd3" font-weight="700" text-anchor="middle" letter-spacing="1.8" >LET’S BUILD SOMETHING MEANINGFUL.</text>
+<text x="290" y="137" font-size="15" fill="#00ff66" font-weight="700" text-anchor="middle" letter-spacing="2" >EMAIL SAGAR  ↗</text>
 </svg>

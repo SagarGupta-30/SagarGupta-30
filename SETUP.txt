@@ -1,8 +1,40 @@
-1. Open https://github.com/SagarGupta-30/SagarGupta-30
-2. Upload README.md and the entire assets/ folder to the repository root.
-3. Upload .github/workflows/snake.yml to the same path.
-4. Commit changes, open Actions, and run "Generate contribution snake" once.
-5. Verify the live portfolio URL in README.md. Replace it if your Vercel domain differs.
-6. Review all project, program and skill claims before publishing.
+Sagar Gupta — Wired GitHub profile
+https://github.com/SagarGupta-30/SagarGupta-30
 
-The hero uses lightweight animated SVG (not GIF). Some renderers may disable SVG animation.
+The README uses the SVGs in assets/ and two generated snake images on the
+output branch. Keep README.md, assets/, scripts/, profile.json, theme.json,
+WIRED-LICENSE.txt and both workflows together in the repository.
+
+Editing the profile
+  1. Change the profile text in profile.json or the colors in theme.json.
+  2. Run python3 -B scripts/build_profile.py from the repository root.
+     Python 3.10 or newer works without any third-party packages.
+  3. Keep the corresponding alt text and destination links in README.md
+     up to date. The four contact buttons and the two project columns
+     use adjacent picture tags to avoid extra whitespace between images.
+  4. Review both desktop and mobile layouts before committing the changes.
+     The portfolio points to https://sagargupta-portfolio-beta.vercel.app/.
+
+GitHub Actions
+  • Generate contribution snake (.github/workflows/snake.yml) runs daily
+    or on demand. It publishes github-snake.svg and github-snake-dark.svg
+    to output. The two color palettes are set in that workflow.
+  • Update profile charts (.github/workflows/update-profile.yml) runs every
+    12 hours, on relevant configuration or script changes, or on demand.
+    It uses the built-in GITHUB_TOKEN and commits only the four changed
+    language and telemetry SVGs to main. No personal token is needed.
+    If branch protection blocks bot pushes, the checked-in charts remain.
+  • To refresh manually, open Actions, select the workflow and choose
+    Run workflow on main. Both workflows need permission to write contents.
+
+Chart definitions
+  Each public, non-fork repository with a detected primary language counts
+  once. These percentages describe repositories, not proficiency or bytes.
+  Contribution totals, best streak, peak day and weekday counts cover
+  364 calendar days through the displayed date, grouped into 52 weeks.
+  The data comes from GitHub's public profile calendar. It can include
+  anonymous totals visible on the profile. No private names are queried.
+
+Design adapted from https://github.com/Gh0st2222/wired-github-profile
+under the MIT license in WIRED-LICENSE.txt. The SVGs use CSS animations.
+Static content remains visible in viewers that disable animation.

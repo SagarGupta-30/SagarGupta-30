@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="309" viewBox="0 0 1000 309" role="img" aria-label="52 weeks through 2026-12-29. 532 contributions. Best streak 23 days.">
+<title>52 weeks through 2026-12-29. 532 contributions. Best streak 23 days.</title>
+<defs>
+<linearGradient id="card" x2="1" y2="1"><stop stop-color="#030d06"/><stop offset="1" stop-color="#06190d"/></linearGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.22"/></pattern>
+  <filter id="glow" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="3.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="waveFill" x2="0" y2="1"><stop stop-color="#00ff66" stop-opacity=".40"/><stop offset="1" stop-color="#00ff66" stop-opacity=".02"/></linearGradient>
+</defs>
+<style>
+text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}
+@media (prefers-reduced-motion:no-preference) {
+  .pulse {animation:pulse 2.4s ease-in-out infinite alternate}
+  @keyframes pulse {to {opacity:.35}}
+}
+</style>
+<path d="M1 16L16 1H999V293L984 308H1Z" stroke="#0f7a3a" stroke-width="1.6" fill="url(#card)" />
+<path d="M13 27V13H27 M960 296h23" stroke="#00ff66" stroke-width="2" fill="none" />
+<text x="30" y="42" font-size="20" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="2.2" >// SIGNAL TELEMETRY</text>
+<text x="970" y="41" font-size="15" fill="#589c72" font-weight="400" text-anchor="end" letter-spacing="1" >52 WEEKS  /  THROUGH 2026-12-29</text>
+<path d="M28 60H972" stroke="#0f7a3a" stroke-width="1" fill="none" />
+<rect x="28" y="83" width="159" height="86" fill="#0a2414" rx="4" fill-opacity=".55" stroke="#0f7a3a" stroke-opacity=".45"/>
+<text x="42" y="110" font-size="14" fill="#589c72" font-weight="700" text-anchor="start" letter-spacing="0" >CONTRIBUTIONS</text>
+<text x="42" y="150" font-size="32" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="0" >532</text>
+<rect x="201" y="83" width="159" height="86" fill="#0a2414" rx="4" fill-opacity=".55" stroke="#0f7a3a" stroke-opacity=".45"/>
+<text x="215" y="110" font-size="14" fill="#589c72" font-weight="700" text-anchor="start" letter-spacing="0" >ACTIVE DAYS</text>
+<text x="215" y="150" font-size="32" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="0" >186</text>
+<rect x="28" y="184" width="159" height="86" fill="#0a2414" rx="4" fill-opacity=".55" stroke="#0f7a3a" stroke-opacity=".45"/>
+<text x="42" y="211" font-size="14" fill="#589c72" font-weight="700" text-anchor="start" letter-spacing="0" >BEST STREAK</text>
+<text x="42" y="251" font-size="32" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >23d</text>
+<rect x="201" y="184" width="159" height="86" fill="#0a2414" rx="4" fill-opacity=".55" stroke="#0f7a3a" stroke-opacity=".45"/>
+<text x="215" y="211" font-size="14" fill="#589c72" font-weight="700" text-anchor="start" letter-spacing="0" >PEAK DAY</text>
+<text x="215" y="251" font-size="32" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="0" >36</text>
+<text x="393" y="113" font-size="16" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="1" >BY WEEKDAY</text>
+<rect x="393" y="152" width="21" height="94" fill="#0a2414" opacity=".45"/>
+<rect x="393" y="194" width="21" height="52" fill="#b6ffd3" fill-opacity=".55"/>
+<text x="403" y="186" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >72</text>
+<text x="403" y="267" font-size="15" fill="#589c72" font-weight="400" text-anchor="middle" letter-spacing="0" >M</text>
+<rect x="428" y="152" width="21" height="94" fill="#0a2414" opacity=".45"/>
+<rect x="428" y="186" width="21" height="60" fill="#b6ffd3" fill-opacity=".55"/>
+<text x="438" y="178" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >82</text>
+<text x="438" y="267" font-size="15" fill="#589c72" font-weight="400" text-anchor="middle" letter-spacing="0" >T</text>
+<rect x="463" y="152" width="21" height="94" fill="#0a2414" opacity=".45"/>
+<rect x="463" y="203" width="21" height="43" fill="#b6ffd3" fill-opacity=".55"/>
+<text x="473" y="195" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >59</text>
+<text x="473" y="267" font-size="15" fill="#589c72" font-weight="400" text-anchor="middle" letter-spacing="0" >W</text>
+<rect x="498" y="152" width="21" height="94" fill="#0a2414" opacity=".45"/>
+<rect x="498" y="195" width="21" height="51" fill="#b6ffd3" fill-opacity=".55"/>
+<text x="508" y="187" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >70</text>
+<text x="508" y="267" font-size="15" fill="#589c72" font-weight="400" text-anchor="middle" letter-spacing="0" >T</text>
+<rect x="533" y="152" width="21" height="94" fill="#0a2414" opacity=".45"/>
+<rect x="533" y="202" width="21" height="44" fill="#b6ffd3" fill-opacity=".55"/>
+<text x="543" y="194" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >61</text>
+<text x="543" y="267" font-size="15" fill="#589c72" font-weight="400" text-anchor="middle" letter-spacing="0" >F</text>
+<rect x="568" y="152" width="21" height="94" fill="#0a2414" opacity=".45"/>
+<rect x="568" y="200" width="21" height="46" fill="#b6ffd3" fill-opacity=".55"/>
+<text x="578" y="192" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >63</text>
+<text x="578" y="267" font-size="15" fill="#589c72" font-weight="400" text-anchor="middle" letter-spacing="0" >S</text>
+<rect x="603" y="152" width="21" height="94" fill="#0a2414" opacity=".45"/>
+<rect x="603" y="155" width="21" height="91" fill="#00ff66" filter="url(#glow)"/>
+<text x="613" y="147" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >125</text>
+<text x="613" y="267" font-size="15" fill="#589c72" font-weight="400" text-anchor="middle" letter-spacing="0" >S</text>
+<text x="674" y="113" font-size="16" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="1" >WEEKLY ACTIVITY</text>
+<path d="M674 246h294" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
+<path d="M674 221h294" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
+<path d="M674 196h294" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
+<path d="M674 171h294" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
+<path d="M674 146h294" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
+<path d="M674.0 246.0L679.8 246.0L685.5 235.6L691.3 246.0L697.1 246.0L702.8 237.7L708.6 192.0L714.4 138.0L720.1 185.8L725.9 158.8L731.6 185.8L737.4 206.5L743.2 212.8L748.9 214.8L754.7 221.1L760.5 216.9L766.2 206.5L772.0 237.7L777.8 212.8L783.5 216.9L789.3 235.6L795.1 229.4L800.8 225.2L806.6 233.5L812.4 225.2L818.1 196.2L823.9 243.9L829.6 235.6L835.4 233.5L841.2 212.8L846.9 208.6L852.7 239.8L858.5 231.5L864.2 235.6L870.0 239.8L875.8 246.0L881.5 241.8L887.3 243.9L893.1 231.5L898.8 221.1L904.6 235.6L910.4 243.9L916.1 246.0L921.9 171.2L927.6 241.8L933.4 241.8L939.2 246.0L944.9 239.8L950.7 241.8L956.5 243.9L962.2 239.8L968.0 221.1V246H674Z" stroke="none" stroke-width="0" fill="url(#waveFill)" />
+<path d="M674.0 246.0L679.8 246.0L685.5 235.6L691.3 246.0L697.1 246.0L702.8 237.7L708.6 192.0L714.4 138.0L720.1 185.8L725.9 158.8L731.6 185.8L737.4 206.5L743.2 212.8L748.9 214.8L754.7 221.1L760.5 216.9L766.2 206.5L772.0 237.7L777.8 212.8L783.5 216.9L789.3 235.6L795.1 229.4L800.8 225.2L806.6 233.5L812.4 225.2L818.1 196.2L823.9 243.9L829.6 235.6L835.4 233.5L841.2 212.8L846.9 208.6L852.7 239.8L858.5 231.5L864.2 235.6L870.0 239.8L875.8 246.0L881.5 241.8L887.3 243.9L893.1 231.5L898.8 221.1L904.6 235.6L910.4 243.9L916.1 246.0L921.9 171.2L927.6 241.8L933.4 241.8L939.2 246.0L944.9 239.8L950.7 241.8L956.5 243.9L962.2 239.8L968.0 221.1" stroke="#00ff66" stroke-width="2.6" fill="none" stroke-linejoin="round" filter="url(#glow)"/>
+<circle cx="714.4" cy="138.0" r="4" fill="#b6ffd3" class="pulse"/>
+<text x="674" y="267" font-size="14" fill="#589c72" font-weight="400" text-anchor="start" letter-spacing="0" >52W AGO</text>
+<text x="972" y="267" font-size="14" fill="#589c72" font-weight="400" text-anchor="end" letter-spacing="0" >NOW</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "username": "SagarGupta-30",
+  "name": "Sagar Gupta",
+  "role": "Software developer",
+  "identity": "Computer science student",
+  "focus": "Open-source contributor",
+  "joined": "Oct 2025",
+  "terminal": [
+    ["$ whoami", "Sagar Gupta / @SagarGupta-30"],
+    ["$ cat about.md", "I like tracing a request from a button", "click to a database query."],
+    ["$ cat learning.md", "I build and debug full-stack apps to", "explore scalable backends and AI workflows."]
+  ],
+  "toolkit": [
+    ["Programming", "JavaScript · Java · C · C++ · Python"],
+    ["Frontend", "HTML · CSS · Bootstrap · Tailwind CSS · React · Next.js"],
+    ["Backend", "Node.js · Express.js · REST API development"],
+    ["Databases & ORM", "MongoDB · PostgreSQL · Supabase · Prisma"],
+    ["AI & data", "RAG · Embeddings · AI apps · AI agents and workflows"],
+    ["Developer tools", "Git · GitHub · VS Code · Postman · Vercel"]
+  ],
+  "projects": [
+    ["ElevateCV AI", "AI résumé builder and analyzer", "Node.js · Express · MongoDB"],
+    ["CareerVerse AI", "AI career simulation platform", "Node.js · Supabase · REST APIs"]
+  ],
+  "community": [
+    ["Google Student Ambassador", "2026", "I help students discover Google's AI tools as I explore its developer ecosystem.", "Student community  /  AI tools"],
+    ["Google Summer of Code", "2026", "I added a countdown and contact management to BabyNest’s emergency calling screen.", "Merged PR  /  AOSSIE-Org/BabyNest#254"],
+    ["GirlScript Summer of Code", "2026", "I contributed to Nyay Setu as a Contributor and Ambassador.", "Nyay Setu"]
+  ]
+}

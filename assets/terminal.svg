@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="416" viewBox="0 0 1000 416" role="img" aria-label="Profile terminal for Sagar Gupta">
+<title>Profile terminal for Sagar Gupta</title>
+<defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.28"/></pattern>
+  <filter id="glow" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="3.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}
+@media (prefers-reduced-motion:no-preference) {
+  .pulse {animation:pulse 2.4s ease-in-out infinite alternate}
+  @keyframes pulse {to {opacity:.35}}
+.cursor {animation:blink 1.2s steps(1) infinite} @keyframes blink {50% {opacity:0}}
+    .typing {animation:typing 7s steps(13) infinite}
+    @keyframes typing {0%,12% {transform:translateX(0)} 42%,88% {transform:translateX(157px)} 100% {transform:translateX(0)}}
+}
+</style>
+<rect x="1" y="1" width="998" height="414" fill="#030d06" rx="11" stroke="#0f7a3a" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="42" fill="#06190d" rx="9"/>
+<path d="M2 44H998" stroke="#0f7a3a" stroke-width="1" fill="none" />
+<circle cx="25" cy="22" r="5.5" fill="#00ff66" />
+<circle cx="45" cy="22" r="5.5" fill="#0f7a3a" />
+<circle cx="65" cy="22" r="5.5" fill="#b6ffd3" />
+<text x="500" y="28" font-size="17" fill="#b6ffd3" font-weight="400" text-anchor="middle" letter-spacing="0" >sagar@wired  ~/profile</text>
+<text x="975" y="28" font-size="16" fill="#589c72" font-weight="400" text-anchor="end" letter-spacing="0" >zsh</text>
+<text x="36" y="84" font-size="19" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="0" >$</text>
+<text x="61" y="84" font-size="19" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >whoami</text>
+<text x="36" y="116" font-size="19" fill="#b6ffd3" font-weight="400" text-anchor="start" letter-spacing="0" >Sagar Gupta / @SagarGupta-30</text>
+<text x="36" y="156" font-size="19" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="0" >$</text>
+<text x="61" y="156" font-size="19" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >cat about.md</text>
+<text x="36" y="188" font-size="19" fill="#d6f5e3" font-weight="400" text-anchor="start" letter-spacing="0" >I like tracing a request from a button</text>
+<text x="36" y="220" font-size="19" fill="#d6f5e3" font-weight="400" text-anchor="start" letter-spacing="0" >click to a database query.</text>
+<text x="36" y="260" font-size="19" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="0" >$</text>
+<text x="61" y="260" font-size="19" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >cat learning.md</text>
+<text x="36" y="292" font-size="19" fill="#d6f5e3" font-weight="400" text-anchor="start" letter-spacing="0" >I build and debug full-stack apps to</text>
+<text x="36" y="324" font-size="19" fill="#d6f5e3" font-weight="400" text-anchor="start" letter-spacing="0" >explore scalable backends and AI workflows.</text>
+<text x="36" y="364" font-size="20" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="0" >$</text>
+<text x="61" y="364" font-size="20" fill="#eafff1" font-weight="400" text-anchor="start" letter-spacing="0" >ls ./projects</text>
+<g class="typing"><rect x="61" y="343" width="176" height="27" fill="#030d06" />
+<rect x="61" y="347" width="11" height="20" fill="#00ff66" class="cursor"/>
+</g>
+<rect x="638" y="74" width="330" height="280" fill="#0a2414" rx="6" fill-opacity=".38" stroke="#0f7a3a" stroke-opacity=".45"/>
+<text x="658" y="103" font-size="15" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="2" >// NAVI NEOFETCH</text>
+<path d="M658 115H948 M658 237H948" stroke="#0f7a3a" stroke-width="1" fill="none" />
+<path d="M757 137h8v-8h76v8h8v62h-8v8h-76v-8h-8z M803 207v12m-28 0h56" stroke="#00ff66" stroke-width="3" fill="#010a04" />
+<path d="M778 153l14 13-14 13m22 1h23" stroke="#b6ffd3" stroke-width="5" fill="none" filter="url(#glow)"/>
+<text x="658" y="265" font-size="16" fill="#589c72" font-weight="400" text-anchor="start" letter-spacing="0" >user</text>
+<text x="754" y="265" font-size="16" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="0" >SagarGupta-30</text>
+<text x="658" y="297" font-size="16" fill="#589c72" font-weight="400" text-anchor="start" letter-spacing="0" >joined</text>
+<text x="754" y="297" font-size="16" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="0" >Oct 2025</text>
+<text x="658" y="329" font-size="16" fill="#589c72" font-weight="400" text-anchor="start" letter-spacing="0" >focus</text>
+<text x="754" y="329" font-size="16" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="0" >Backend + AI</text>
+<path d="M1 380H999" stroke="#0f7a3a" stroke-width="1" fill="none" />
+<text x="36" y="403" font-size="14" fill="#589c72" font-weight="400" text-anchor="start" letter-spacing="1.3" >TTY0  //  UTF-8</text>
+<text x="964" y="403" font-size="14" fill="#00ff66" font-weight="400" text-anchor="end" letter-spacing="1.2" >BUILD. LEARN. ITERATE.</text>
+<rect x="2" y="46" width="996" height="366" fill="url(#scan)" />
+</svg>

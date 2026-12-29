@@ -1,49 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="186" viewBox="0 0 520 186" fill="none">
-  <title>CareerVerse AI</title>
-  <defs>
-    <linearGradient id="base" x2="1" y2="1"><stop offset="0" stop-color="#081327"/><stop offset="1" stop-color="#101e46"/></linearGradient>
-    <radialGradient id="aura"><stop stop-color="#417aff" stop-opacity="0.58"/><stop offset="1" stop-color="#417aff" stop-opacity="0"/></radialGradient>
-    <linearGradient id="glass" x2="1" y2="1"><stop offset="0" stop-color="#1e3992"/><stop offset="1" stop-color="#101e46"/></linearGradient>
-    <linearGradient id="face" x2="1" y2="1"><stop offset="0" stop-color="#6d95ff"/><stop offset="1" stop-color="#2838a1"/></linearGradient>
-    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#92b6ff" opacity=".2"/></pattern>
-    <clipPath id="card"><rect width="520" height="186" rx="18"/></clipPath>
-  </defs>
-  <g clip-path="url(#card)">
-    <rect width="520" height="186" fill="url(#base)"/>
-    <rect width="520" height="186" fill="url(#grid)"/>
-    <g transform="translate(420 90) scale(1)">
-      <circle r="158" fill="url(#aura)" opacity=".8"/>
-      <circle r="102" stroke="#92b6ff" stroke-opacity=".28" stroke-dasharray="2 7"/>
-      <ellipse rx="138" ry="59" transform="rotate(-32)" stroke="#92b6ff" opacity=".23"/>
-      <path d="M-86 -52h10m-5 -5v10" stroke="#77d6ff" stroke-opacity="0.62"/><path d="M82 47h10m-5 -5v10" stroke="#77d6ff" stroke-opacity="0.62"/>
-      <g transform="translate(-45 40)" stroke-width="1.6" stroke-linejoin="round">
-        <path d="m-31 0 31-15L31 0v14L0 29l-31-15Z" fill="url(#glass)" stroke="#447ffa"/>
-        <path d="M0 14v15l31-15V0Z" fill="#0e225c" stroke="#447ffa"/>
-        <path d="M-31 0 0-15 31 0 0 15Z" fill="url(#face)" stroke="#92b6ff"/>
-        <path d="M-22 0 0-11 22 0 0 11Z" fill="#193389" stroke="#73aaff"/>
-      </g>
-      <g transform="translate(0 7)" stroke-width="1.6" stroke-linejoin="round">
-        <path d="m-31 0 31-15L31 0v14L0 29l-31-15Z" fill="url(#glass)" stroke="#447ffa"/>
-        <path d="M0 14v15l31-15V0Z" fill="#0e225c" stroke="#447ffa"/>
-        <path d="M-31 0 0-15 31 0 0 15Z" fill="url(#face)" stroke="#92b6ff"/>
-        <path d="M-22 0 0-11 22 0 0 11Z" fill="#193389" stroke="#73aaff"/>
-      </g>
-      <g transform="translate(45 -26)" stroke-width="1.6" stroke-linejoin="round">
-        <path d="m-31 0 31-15L31 0v14L0 29l-31-15Z" fill="url(#glass)" stroke="#447ffa"/>
-        <path d="M0 14v15l31-15V0Z" fill="#0e225c" stroke="#447ffa"/>
-        <path d="M-31 0 0-15 31 0 0 15Z" fill="url(#face)" stroke="#92b6ff"/>
-        <path d="M-22 0 0-11 22 0 0 11Z" fill="#193389" stroke="#73aaff"/>
-      </g>
-      <path d="M-45 40v-13q0-8 9-12L-8 3Q0 0 0-9v-6q0-6 8-10l20-9" stroke="#65eaff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="-45" cy="40" r="6" fill="#61eaff" stroke="#c9faff" stroke-width="2"/>
-      <circle cx="0" cy="5" r="5" fill="#61eaff" stroke="#c9faff" stroke-width="2"/>
-      <circle cx="42" cy="-45" r="48" fill="url(#aura)"/>
-      <path transform="translate(42 -50) scale(25)" d="M0-1Q.06-.06 1 0Q.06.06 0 1Q-.06.06-1 0Q-.06-.06 0-1" fill="#affcff"/><path transform="translate(64 -65) scale(9)" d="M0-1Q.06-.06 1 0Q.06.06 0 1Q-.06.06-1 0Q-.06-.06 0-1" fill="#b6fbff"/><path transform="translate(-39 -26) scale(8)" d="M0-1Q.06-.06 1 0Q.06.06 0 1Q-.06.06-1 0Q-.06-.06 0-1" fill="#b6fbff"/>
-
-    </g>
-    <text x="25" y="53" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="600" font-size="15" fill="#92b6ff" letter-spacing="2">CAREER SIMULATION</text>
-    <text x="24" y="102" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-weight="700" font-size="40" fill="#f4f9ff" letter-spacing="-1.5">CareerVerse AI</text>
-    <text x="26" y="145" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-weight="400" font-size="19" fill="#bfd8f2" letter-spacing="-0.1" word-spacing="2">Node.js   ·   Supabase   ·   REST APIs</text>
-  </g>
-  <rect x="1" y="1" width="518" height="184" rx="17" stroke="#3759ab" stroke-width="2"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="214" viewBox="0 0 500 214" role="img" aria-label="CareerVerse AI — AI career simulation platform">
+<title>CareerVerse AI — AI career simulation platform</title>
+<defs>
+<linearGradient id="card" x2="1" y2="1"><stop stop-color="#030d06"/><stop offset="1" stop-color="#06190d"/></linearGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.22"/></pattern>
+  <filter id="glow" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="3.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}
+@media (prefers-reduced-motion:no-preference) {
+  .pulse {animation:pulse 2.4s ease-in-out infinite alternate}
+  @keyframes pulse {to {opacity:.35}}
+}
+</style>
+<g transform="translate(4)">
+<path d="M1 16L16 1H491V198L476 213H1Z" stroke="#0f7a3a" stroke-width="1.6" fill="url(#card)" />
+<path d="M13 27V13H27 M452 201h23" stroke="#00ff66" stroke-width="2" fill="none" />
+<text x="28" y="36" font-size="16" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="2" >// APP 02</text>
+<text x="464" y="36" font-size="15" fill="#b6ffd3" font-weight="700" text-anchor="end" letter-spacing="0" >[ AI ]</text>
+<path d="M28 53H464" stroke="#0f7a3a" stroke-width="1" fill="none" />
+<text x="28" y="102" font-size="33" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="-0.6" >CareerVerse AI</text>
+<text x="28" y="139" font-size="19" fill="#b6ffd3" font-weight="400" text-anchor="start" letter-spacing="0" >AI career simulation platform</text>
+<text x="28" y="182" font-size="17" fill="#00ff66" font-weight="400" text-anchor="start" letter-spacing="0" >Node.js · Supabase · REST APIs</text>
+<rect x="4" y="10" width="484" height="192" fill="url(#scan)" />
+</g></svg>

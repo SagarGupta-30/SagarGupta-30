@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="57" viewBox="0 0 250 57" role="img" aria-label="Live demo">
+<title>Live demo</title>
+<defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.22"/></pattern>
+  <filter id="glow" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="3.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}
+@media (prefers-reduced-motion:no-preference) {
+  .pulse {animation:pulse 2.4s ease-in-out infinite alternate}
+  @keyframes pulse {to {opacity:.35}}
+}
+</style>
+<path d="M4 13L15 2H246V44L235 55H4Z" stroke="#00ff66" stroke-width="2" fill="#00ff66" />
+<text x="20" y="35" font-size="18" fill="#010a04" font-weight="700" text-anchor="start" letter-spacing="0" >&gt;</text>
+<path d="M214 35l12-12m-11 0h11v11" stroke="#010a04" stroke-width="2.5" fill="none" />
+<text x="125" y="35" font-size="19" fill="#010a04" font-weight="700" text-anchor="middle" letter-spacing="2" >LIVE DEMO</text>
+</svg>

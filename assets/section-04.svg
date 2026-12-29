@@ -1,6 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="55" height="30" viewBox="0 0 55 30" fill="none">
-  <title>04</title>
-  <rect x=".75" y=".75" width="38.5" height="28.5" rx="7" fill="#0b2137" stroke="#28577a" stroke-width="1.5"/>
-  <text x="20" y="21" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="17" fill="#55ebfd" letter-spacing="0.5" text-anchor="middle">04</text>
-  <path d="m45 23 6-16" stroke="#379dcf" stroke-width="2.5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="43" viewBox="0 0 1000 43" role="img" aria-label="CONTRIBUTION SNAKE">
+<title>CONTRIBUTION SNAKE</title>
+<defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.22"/></pattern>
+  <filter id="glow" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="3.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}
+@media (prefers-reduced-motion:no-preference) {
+  .pulse {animation:pulse 2.4s ease-in-out infinite alternate}
+  @keyframes pulse {to {opacity:.35}}
+.sweep {animation:dash 5s linear infinite} @keyframes dash {to {stroke-dashoffset:-1000}}
+}
+</style>
+<path d="M1 21H312M688 21H999" stroke="#0f7a3a" stroke-width="1.4" fill="none" />
+<path d="M352 1H648l12 20-12 21H352l-12 -21Z" stroke="#0f7a3a" stroke-width="1.5" fill="#030d06" />
+<text x="500" y="27" font-size="18" fill="#00ff66" font-weight="700" text-anchor="middle" letter-spacing="2" >CONTRIBUTION SNAKE</text>
+<path d="M324 14l10 7-10 7-10-7Z" stroke="#00c24e" stroke-width="1.6" fill="#b6ffd3" class="pulse"/>
+<path d="M676 14l10 7-10 7-10-7Z" stroke="#00c24e" stroke-width="1.6" fill="#b6ffd3" class="pulse"/>
+<path d="M0 21H312M1000 21H688" stroke="#00ff66" stroke-width="2" fill="none" stroke-dasharray="64 436" class="sweep"/>
 </svg>

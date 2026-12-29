@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="505" viewBox="0 0 580 505" role="img" aria-label="Primary languages in 29 public non-fork repositories">
+<title>Primary languages in 29 public non-fork repositories</title>
+<defs>
+<linearGradient id="card" x2="1" y2="1"><stop stop-color="#030d06"/><stop offset="1" stop-color="#06190d"/></linearGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.22"/></pattern>
+  <filter id="glow" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="3.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}
+@media (prefers-reduced-motion:no-preference) {
+  .pulse {animation:pulse 2.4s ease-in-out infinite alternate}
+  @keyframes pulse {to {opacity:.35}}
+}
+</style>
+<path d="M1 16L16 1H579V489L564 504H1Z" stroke="#0f7a3a" stroke-width="1.6" fill="url(#card)" />
+<path d="M13 27V13H27 M540 492h23" stroke="#00ff66" stroke-width="2" fill="none" />
+<text x="30" y="42" font-size="20" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="2.2" >// LANGUAGE MATRIX</text>
+<text x="550" y="41" font-size="15" fill="#589c72" font-weight="400" text-anchor="end" letter-spacing="1" >29 REPOS</text>
+<path d="M28 60H552" stroke="#0f7a3a" stroke-width="1" fill="none" />
+<text x="28" y="111" font-size="18" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="1" >PRIMARY LANGUAGE</text>
+<text x="28" y="149" font-size="18" fill="#589c72" font-weight="400" text-anchor="start" letter-spacing="0" >Public repositories</text>
+<text x="28" y="177" font-size="18" fill="#589c72" font-weight="400" text-anchor="start" letter-spacing="0" >Forks excluded</text>
+<circle cx="458" cy="157" r="57" fill="none" stroke="#0a2414" stroke-width="16"/>
+<circle cx="34" cy="257" r="6" fill="#f1e05a" />
+<text x="54" y="263" font-size="18" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >JavaScript</text>
+<rect x="205" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="205" y="249" width="12" height="14" fill="#f1e05a" />
+<rect x="220" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="220" y="249" width="12" height="14" fill="#f1e05a" />
+<rect x="235" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="235" y="249" width="12" height="14" fill="#f1e05a" />
+<rect x="250" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="250" y="249" width="12" height="14" fill="#f1e05a" />
+<rect x="265" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="265" y="249" width="12" height="14" fill="#f1e05a" />
+<rect x="280" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="280" y="249" width="2.07" height="14" fill="#f1e05a" />
+<rect x="295" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="310" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="325" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="340" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="355" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="370" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="385" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="400" y="249" width="12" height="14" fill="#0a2414" />
+<rect x="415" y="249" width="12" height="14" fill="#0a2414" />
+<text x="553" y="263" font-size="18" fill="#d6f5e3" font-weight="700" text-anchor="end" letter-spacing="0" >34.5%</text>
+<circle cx="458" cy="157" r="57" fill="none" pathLength="100" stroke="#f1e05a" stroke-width="16" stroke-dasharray="34.0328 65.9672" stroke-dashoffset="0.0000" transform="rotate(-90 458 157)"/>
+<circle cx="34" cy="292" r="6" fill="#e34c26" />
+<text x="54" y="298" font-size="18" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >HTML</text>
+<rect x="205" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="205" y="284" width="12" height="14" fill="#e34c26" />
+<rect x="220" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="220" y="284" width="12" height="14" fill="#e34c26" />
+<rect x="235" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="235" y="284" width="12" height="14" fill="#e34c26" />
+<rect x="250" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="250" y="284" width="12" height="14" fill="#e34c26" />
+<rect x="265" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="265" y="284" width="1.66" height="14" fill="#e34c26" />
+<rect x="280" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="295" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="310" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="325" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="340" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="355" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="370" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="385" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="400" y="284" width="12" height="14" fill="#0a2414" />
+<rect x="415" y="284" width="12" height="14" fill="#0a2414" />
+<text x="553" y="298" font-size="18" fill="#d6f5e3" font-weight="700" text-anchor="end" letter-spacing="0" >27.6%</text>
+<circle cx="458" cy="157" r="57" fill="none" pathLength="100" stroke="#e34c26" stroke-width="16" stroke-dasharray="27.1362 72.8638" stroke-dashoffset="-34.4828" transform="rotate(-90 458 157)"/>
+<circle cx="34" cy="327" r="6" fill="#3178c6" />
+<text x="54" y="333" font-size="18" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >TypeScript</text>
+<rect x="205" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="205" y="319" width="12" height="14" fill="#3178c6" />
+<rect x="220" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="220" y="319" width="12" height="14" fill="#3178c6" />
+<rect x="235" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="235" y="319" width="0.83" height="14" fill="#3178c6" />
+<rect x="250" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="265" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="280" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="295" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="310" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="325" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="340" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="355" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="370" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="385" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="400" y="319" width="12" height="14" fill="#0a2414" />
+<rect x="415" y="319" width="12" height="14" fill="#0a2414" />
+<text x="553" y="333" font-size="18" fill="#d6f5e3" font-weight="700" text-anchor="end" letter-spacing="0" >13.8%</text>
+<circle cx="458" cy="157" r="57" fill="none" pathLength="100" stroke="#3178c6" stroke-width="16" stroke-dasharray="13.3431 86.6569" stroke-dashoffset="-62.0690" transform="rotate(-90 458 157)"/>
+<circle cx="34" cy="362" r="6" fill="#9162d9" />
+<text x="54" y="368" font-size="18" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >CSS</text>
+<rect x="205" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="205" y="354" width="12" height="14" fill="#9162d9" />
+<rect x="220" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="220" y="354" width="0.41" height="14" fill="#9162d9" />
+<rect x="235" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="250" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="265" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="280" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="295" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="310" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="325" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="340" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="355" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="370" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="385" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="400" y="354" width="12" height="14" fill="#0a2414" />
+<rect x="415" y="354" width="12" height="14" fill="#0a2414" />
+<text x="553" y="368" font-size="18" fill="#d6f5e3" font-weight="700" text-anchor="end" letter-spacing="0" >6.9%</text>
+<circle cx="458" cy="157" r="57" fill="none" pathLength="100" stroke="#9162d9" stroke-width="16" stroke-dasharray="6.4466 93.5534" stroke-dashoffset="-75.8621" transform="rotate(-90 458 157)"/>
+<circle cx="34" cy="397" r="6" fill="#b07219" />
+<text x="54" y="403" font-size="18" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >Java</text>
+<rect x="205" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="205" y="389" width="12" height="14" fill="#b07219" />
+<rect x="220" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="220" y="389" width="0.41" height="14" fill="#b07219" />
+<rect x="235" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="250" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="265" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="280" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="295" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="310" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="325" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="340" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="355" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="370" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="385" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="400" y="389" width="12" height="14" fill="#0a2414" />
+<rect x="415" y="389" width="12" height="14" fill="#0a2414" />
+<text x="553" y="403" font-size="18" fill="#d6f5e3" font-weight="700" text-anchor="end" letter-spacing="0" >6.9%</text>
+<circle cx="458" cy="157" r="57" fill="none" pathLength="100" stroke="#b07219" stroke-width="16" stroke-dasharray="6.4466 93.5534" stroke-dashoffset="-82.7586" transform="rotate(-90 458 157)"/>
+<circle cx="34" cy="432" r="6" fill="#3572a5" />
+<text x="54" y="438" font-size="18" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >Python</text>
+<rect x="205" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="205" y="424" width="12" height="14" fill="#3572a5" />
+<rect x="220" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="220" y="424" width="0.41" height="14" fill="#3572a5" />
+<rect x="235" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="250" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="265" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="280" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="295" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="310" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="325" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="340" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="355" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="370" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="385" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="400" y="424" width="12" height="14" fill="#0a2414" />
+<rect x="415" y="424" width="12" height="14" fill="#0a2414" />
+<text x="553" y="438" font-size="18" fill="#d6f5e3" font-weight="700" text-anchor="end" letter-spacing="0" >6.9%</text>
+<circle cx="458" cy="157" r="57" fill="none" pathLength="100" stroke="#3572a5" stroke-width="16" stroke-dasharray="6.4466 93.5534" stroke-dashoffset="-89.6552" transform="rotate(-90 458 157)"/>
+<circle cx="34" cy="467" r="6" fill="#f34b7d" />
+<text x="54" y="473" font-size="18" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >C++</text>
+<rect x="205" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="205" y="459" width="6.21" height="14" fill="#f34b7d" />
+<rect x="220" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="235" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="250" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="265" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="280" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="295" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="310" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="325" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="340" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="355" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="370" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="385" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="400" y="459" width="12" height="14" fill="#0a2414" />
+<rect x="415" y="459" width="12" height="14" fill="#0a2414" />
+<text x="553" y="473" font-size="18" fill="#d6f5e3" font-weight="700" text-anchor="end" letter-spacing="0" >3.4%</text>
+<circle cx="458" cy="157" r="57" fill="none" pathLength="100" stroke="#f34b7d" stroke-width="16" stroke-dasharray="3.1034 96.8966" stroke-dashoffset="-96.5517" transform="rotate(-90 458 157)"/>
+<text x="458" y="158" font-size="32" fill="#eafff1" font-weight="700" text-anchor="middle" letter-spacing="0" >7</text>
+<text x="458" y="181" font-size="14" fill="#b6ffd3" font-weight="700" text-anchor="middle" letter-spacing="1" >LANGS</text>
+</svg>

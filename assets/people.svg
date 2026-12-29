@@ -1,5 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34" fill="none">
-  <title>Community</title>
-  <rect x=".75" y=".75" width="32.5" height="32.5" rx="9" stroke="#2c537a" stroke-width="1.5" fill="#0c213a"/>
-  <g transform="translate(6 6) scale(0.9167)" stroke="#93e7ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M1.5 20v-1q0-4 4-4H12q4 0 4 4v1M16 4a4 4 0 0 1 0 8m2 3q4 0 4 4v1"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="119" viewBox="0 0 1000 119" role="img" aria-label="GirlScript Summer of Code 2026. I contributed to Nyay Setu as a Contributor and Ambassador.">
+<title>GirlScript Summer of Code 2026. I contributed to Nyay Setu as a Contributor and Ambassador.</title>
+<defs>
+<linearGradient id="card" x2="1" y2="1"><stop stop-color="#030d06"/><stop offset="1" stop-color="#06190d"/></linearGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.22"/></pattern>
+  <filter id="glow" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="3.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}
+@media (prefers-reduced-motion:no-preference) {
+  .pulse {animation:pulse 2.4s ease-in-out infinite alternate}
+  @keyframes pulse {to {opacity:.35}}
+}
+</style>
+<path d="M1 16L16 1H999V103L984 118H1Z" stroke="#0f7a3a" stroke-width="1.6" fill="url(#card)" />
+<path d="M13 27V13H27 M960 106h23" stroke="#00ff66" stroke-width="2" fill="none" />
+<text x="30" y="41" font-size="24" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >GirlScript Summer of Code</text>
+<text x="970" y="40" font-size="17" fill="#b6ffd3" font-weight="700" text-anchor="end" letter-spacing="0" >[ 2026 ]</text>
+<text x="30" y="76" font-size="17" fill="#d6f5e3" font-weight="400" text-anchor="start" letter-spacing="0" >I contributed to Nyay Setu as a Contributor and Ambassador.</text>
+<text x="30" y="101" font-size="16" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="0" >↗  Nyay Setu</text>
 </svg>
