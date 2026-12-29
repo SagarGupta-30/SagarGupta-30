@@ -1,1 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160"><rect width="1200" height="160" rx="18" fill="#0b1c2a" stroke="#24dce8"/><text x="35" y="48" fill="#65eaf0" font-family="monospace" font-size="14">HAVE AN IDEA?</text><text x="35" y="100" fill="#fff" font-family="Arial" font-size="34" font-weight="bold">Let's build something meaningful.</text><text x="37" y="135" fill="#b6d3df" font-family="Arial" font-size="16">Open to learning, collaboration and interesting engineering problems.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="146" viewBox="0 0 1200 146" fill="none">
+  <title>Have an idea? Let&#x27;s build something meaningful.</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop offset="0" stop-color="#071329"/><stop offset="1" stop-color="#10345a"/></linearGradient>
+    <linearGradient id="thread" x2="1" y2="1"><stop offset="0" stop-color="#3158c1"/><stop offset="1" stop-color="#44f0ff"/></linearGradient>
+    <radialGradient id="aura"><stop stop-color="#03dbff" stop-opacity="0.33"/><stop offset="1" stop-color="#03dbff" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="1200" height="146" rx="19"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="146" fill="url(#bg)"/>
+    <g transform="translate(1100 73)" stroke="url(#thread)" opacity="0.65" stroke-width="1.3">
+      <path d="M-408 179C-131 108-40 -240 194 -66"/>
+      <path d="M-408 176C-131 101-40 -229 194 -60"/>
+      <path d="M-408 173C-131 94-40 -218 194 -54"/>
+      <path d="M-408 170C-131 87-40 -207 194 -48"/>
+      <path d="M-408 167C-131 80-40 -196 194 -42"/>
+      <path d="M-408 164C-131 73-40 -185 194 -36"/>
+      <path d="M-408 161C-131 66-40 -174 194 -30"/>
+      <path d="M-408 158C-131 59-40 -163 194 -24"/>
+      <path d="M-408 155C-131 52-40 -152 194 -18"/>
+      <path d="M-408 152C-131 45-40 -141 194 -12"/>
+      <path d="M-408 149C-131 38-40 -130 194 -6"/>
+      <path d="M-408 146C-131 31-40 -119 194 0"/>
+      <path d="M-408 143C-131 24-40 -108 194 6"/>
+      <path d="M-408 140C-131 17-40 -97 194 12"/>
+      <path d="M-408 137C-131 10-40 -86 194 18"/>
+      <path d="M-408 134C-131 3-40 -75 194 24"/>
+      <path d="M-408 131C-131 -4-40 -64 194 30"/>
+      <path d="M-408 128C-131 -11-40 -53 194 36"/>
+    </g>
+    <circle cx="1100" cy="73" r="152" fill="url(#aura)"/>
+    <circle cx="1100" cy="73" r="34" fill="#55ebfd"/>
+    <g transform="translate(1081 54) scale(1.5833)" stroke="#071329" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></g>
+    <text x="49" y="47" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="600" font-size="18" fill="#55ebfd" letter-spacing="2.5">HAVE AN IDEA?</text>
+    <text x="48" y="101" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-weight="700" font-size="42" fill="#f4f9ff" letter-spacing="-1.3">Let&#x27;s build something meaningful.</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="144" rx="18" stroke="#295577" stroke-width="2"/>
+</svg>

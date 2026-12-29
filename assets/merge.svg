@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34" fill="none">
+  <title>Pull request</title>
+  <rect x=".75" y=".75" width="32.5" height="32.5" rx="9" stroke="#2c537a" stroke-width="1.5" fill="#0c213a"/>
+  <g transform="translate(6 6) scale(0.9167)" stroke="#88baff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.7"/><circle cx="6" cy="19" r="2.7"/><circle cx="18" cy="14" r="2.7"/><path d="M6 7.7v8.6m0-8.6C6 12 11 14 15.3 14"/></g>
+</svg>

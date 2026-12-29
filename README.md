@@ -1,99 +1,107 @@
-<!-- Sagar Gupta | GitHub Profile README -->
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/hero-mobile.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg" />
-  <img src="./assets/hero.svg" width="100%" alt="Sagar Gupta — Software Developer and Open Source Contributor. Building ideas into digital experiences." />
-</picture>
-
-<br />
-
+<!-- Sagar Gupta | GitHub profile -->
 <p align="center">
-  <a href="https://sagargupta-portfolio-beta.vercel.app/"><img src="./assets/link-portfolio.svg" height="36" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/sagar-gupta-52626a381"><img src="./assets/link-linkedin.svg" height="36" alt="LinkedIn" /></a>
-  <a href="mailto:guptasagar0130@gmail.com"><img src="./assets/link-email.svg" height="36" alt="Email" /></a>
-  <a href="https://github.com/SagarGupta-30"><img src="./assets/link-github.svg" height="36" alt="GitHub" /></a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg" />
+    <img src="./assets/hero.svg" width="100%" alt="Sagar Gupta — Software developer and open-source contributor working on backend, full-stack and AI applications." />
+  </picture>
 </p>
 
-<br />
+<p align="center">
+  <a href="https://sagargupta-portfolio-beta.vercel.app/"><picture>
+    <source media="(max-width: 600px)" srcset="./assets/link-portfolio-mobile.svg" />
+    <img src="./assets/link-portfolio.svg" width="23%" alt="Portfolio" />
+  </picture></a>
+  <a href="https://linkedin.com/in/sagar-gupta-52626a381"><picture>
+    <source media="(max-width: 600px)" srcset="./assets/link-linkedin-mobile.svg" />
+    <img src="./assets/link-linkedin.svg" width="23%" alt="LinkedIn" />
+  </picture></a>
+  <a href="mailto:guptasagar0130@gmail.com"><picture>
+    <source media="(max-width: 600px)" srcset="./assets/link-email-mobile.svg" />
+    <img src="./assets/link-email.svg" width="23%" alt="Email" />
+  </picture></a>
+  <a href="https://github.com/SagarGupta-30"><picture>
+    <source media="(max-width: 600px)" srcset="./assets/link-github-mobile.svg" />
+    <img src="./assets/link-github.svg" width="23%" alt="GitHub" />
+  </picture></a>
+</p>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/section-01-mobile.svg" /><img src="./assets/section-01.svg" width="100%" alt="01 — A human behind the handle" /></picture>
+I'm a **computer science student** who likes figuring out what happens between a button click and a database query. I learn by building full-stack apps, debugging them and experimenting with AI.
 
-<br />
+## <picture><source media="(max-width: 600px)" srcset="./assets/section-01-mobile.svg" /><img src="./assets/section-01.svg" height="26" align="top" alt="" /></picture> Featured projects
 
-**Hey, I'm Sagar.** I'm a Computer Science student, software developer and open-source contributor who enjoys understanding how things work under the hood.
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/SagarGupta-30/elevatecv-ai">
+        <picture>
+          <source media="(max-width: 600px)" srcset="./assets/project-elevatecv-mobile.svg" />
+          <img src="./assets/project-elevatecv.svg" width="100%" alt="ElevateCV AI — Node.js, Express and MongoDB" />
+        </picture>
+      </a>
+      <p>Build and analyze résumés with AI.</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/SagarGupta-30/CareerVerse-AI-">
+        <picture>
+          <source media="(max-width: 600px)" srcset="./assets/project-careerverse-mobile.svg" />
+          <img src="./assets/project-careerverse.svg" width="100%" alt="CareerVerse AI — Node.js, Supabase and REST APIs" />
+        </picture>
+      </a>
+      <p>Simulate career paths with AI.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://elevatecv-ai-rose.vercel.app/"><strong>Live&nbsp;demo&nbsp;↗</strong></a>&emsp;<a href="https://github.com/SagarGupta-30/elevatecv-ai">Repository</a>
+    </td>
+    <td align="center">
+      <a href="https://career-verse-ai.vercel.app/"><strong>Live&nbsp;demo&nbsp;↗</strong></a>&emsp;<a href="https://github.com/SagarGupta-30/CareerVerse-AI-">Repository</a>
+    </td>
+  </tr>
+</table>
 
-I like turning ideas into working software — exploring **backend engineering, full-stack development, databases and AI-powered applications**. I learn best by building, experimenting, debugging and improving things one step at a time.
+<p align="center"><a href="https://github.com/SagarGupta-30?tab=repositories"><strong>Explore all repositories ↗</strong></a></p>
 
-My journey has also taken me into student technology communities and open source through **Google Student Ambassador 2026, Google Summer of Code 2026, and GirlScript Summer of Code 2026**. These are separate experiences, each contributing to how I learn and collaborate.
+## <picture><source media="(max-width: 600px)" srcset="./assets/section-02-mobile.svg" /><img src="./assets/section-02.svg" height="26" align="top" alt="" /></picture> My creative toolkit
 
-> **I build to understand. I experiment to learn. I keep improving to make things useful.**
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/toolkit-mobile.svg" />
+    <img src="./assets/toolkit.svg" width="100%" alt="Programming — JavaScript, Java, C, C++, Python. Frontend — HTML, CSS, Bootstrap, Tailwind CSS, React, Next.js. Backend — Node.js, Express.js, REST API development. Databases &amp; ORM — MongoDB, PostgreSQL, Supabase, Prisma. AI &amp; data — RAG, embeddings, AI-powered application development, AI agents and workflows. Developer tools — Git, GitHub, VS Code, Postman, Vercel." />
+  </picture>
+</p>
 
-<br />
+I'm currently exploring **backend engineering**, scalable application design, AI workflows and open-source development.
 
-<picture><source media="(max-width: 600px)" srcset="./assets/section-02-mobile.svg" /><img src="./assets/section-02.svg" width="100%" alt="02 — Ideas, out in the open. Selected work." /></picture>
+## <picture><source media="(max-width: 600px)" srcset="./assets/section-03-mobile.svg" /><img src="./assets/section-03.svg" height="26" align="top" alt="" /></picture> Open source &amp; community
 
-<br />
+### <img src="./assets/speaker.svg" width="26" align="top" alt="" /> Google Student Ambassador 2026
 
-A couple of projects from my building journey. Explore the repositories and live demos.
+I help students discover Google's AI tools as I explore its developer ecosystem.
 
-<a href="https://github.com/SagarGupta-30/elevatecv-ai"><img src="./assets/project-elevatecv.svg" width="420" alt="ElevateCV AI — AI-powered resume builder and analyzer" /></a>
-<a href="https://github.com/SagarGupta-30/CareerVerse-AI-"><img src="./assets/project-careerverse.svg" width="420" alt="CareerVerse AI — AI-powered career simulation platform" /></a>
+### <img src="./assets/merge.svg" width="26" align="top" alt="" /> Google Summer of Code 2026
 
-- **[ElevateCV AI — Live Demo](https://elevatecv-ai-rose.vercel.app/)**
-- **[CareerVerse AI — Live Demo](https://career-verse-ai.vercel.app/)**
+My merged PR [AOSSIE-Org/BabyNest#254](https://github.com/AOSSIE-Org/BabyNest/pull/254#issuecomment-6101524316) added a countdown and contact management to BabyNest's emergency calling screen.
 
-**[Explore all repositories ↗](https://github.com/SagarGupta-30?tab=repositories)**
+### <img src="./assets/people.svg" width="26" align="top" alt="" /> GirlScript Summer of Code 2026
 
-<br />
+As a **Contributor and Ambassador**, I worked on [Nyay Setu](https://nyaysetu-lovat.vercel.app/).
 
-<picture><source media="(max-width: 600px)" srcset="./assets/section-03-mobile.svg" /><img src="./assets/section-03.svg" width="100%" alt="03 — My creative toolkit" /></picture>
+## <picture><source media="(max-width: 600px)" srcset="./assets/section-04-mobile.svg" /><img src="./assets/section-04.svg" height="26" align="top" alt="" /></picture> Contribution history
 
-<br />
-
-Tools I use :  technologies I've worked with, and areas I'm actively exploring.
-
-| Area | Technologies & tools |
-| :--- | :--- |
-| **Programming** | JavaScript · Java · C · C++ · Python |
-| **Frontend** | HTML · CSS · Bootstrap · Tailwind CSS · React · Next.js |
-| **Backend** | Node.js · Express.js · REST API development |
-| **Databases & ORM** | MongoDB · PostgreSQL · Supabase · Prisma |
-| **AI & data** | RAG · Embeddings · AI-powered application development · AI agents and workflows |
-| **Developer tools** | Git · GitHub · VS Code · Postman · Vercel |
-
-**Currently exploring:** stronger backend engineering, scalable application design, AI-powered workflows and open-source development.
-
-<br />
-
-
-  <summary><b>Open-source journey & community</b></summary>
-  <br />
-   Google Student Ambassador 2026 — exploring Google's technology ecosystem and helping build awareness of its AI tools.
-  
-   Google Summer of Code 2026.    — open-source contribution experience, including a merged pull request for [AOSSIE-Org/BabyNest].                (https://github.com/AOSSIE-Org/BabyNest/pull/254#issuecomment-6101524316).
-   
-  GirlScript Summer of Code 2026** — Contributor and Ambassador; participated in the open-source community and contributed to [Nyay Setu].          (https://nyaysetu-lovat.vercel.app/).
-  
-  <br />
-  Google Summer of Code and GirlScript Summer of Code are two distinct programs.
-
-
-<br />
-
-
-  <summary><b>A little motion from my contribution history 🐍</b></summary>
-  <br />
+<p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SagarGupta-30/SagarGupta-30/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SagarGupta-30/SagarGupta-30/output/github-snake.svg" />
-    <img alt="Animated snake tracing Sagar's GitHub contribution history" src="https://raw.githubusercontent.com/SagarGupta-30/SagarGupta-30/output/github-snake.svg" width="100%" />
+    <img src="https://raw.githubusercontent.com/SagarGupta-30/SagarGupta-30/output/github-snake.svg" width="100%" alt="Animated snake tracing Sagar Gupta's GitHub contributions" />
   </picture>
-  
+</p>
 
-
-<br />
-
-<a href="mailto:guptasagar0130@gmail.com"><picture><source media="(max-width: 600px)" srcset="./assets/footer-mobile.svg" /><img src="./assets/footer.svg" width="100%" alt="Have an idea? Let's build something meaningful." /></picture></a>
+<a href="mailto:guptasagar0130@gmail.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/footer-mobile.svg" />
+    <img src="./assets/footer.svg" width="100%" alt="Have an idea? Let's build something meaningful. Email Sagar about collaborating on an engineering problem." />
+  </picture>
+</a>
 
 <p align="center"><sub>Build. Learn. Iterate. &nbsp; / &nbsp; <a href="https://github.com/SagarGupta-30">@SagarGupta-30</a></sub></p>
