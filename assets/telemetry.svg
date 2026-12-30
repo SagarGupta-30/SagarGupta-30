@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="309" viewBox="0 0 1000 309" role="img" aria-label="52 weeks through 2026-12-29. 532 contributions. Best streak 23 days.">
-<title>52 weeks through 2026-12-29. 532 contributions. Best streak 23 days.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="309" viewBox="0 0 1000 309" role="img" aria-label="52 weeks through 2026-12-30. 534 contributions. Best streak 23 days.">
+<title>52 weeks through 2026-12-30. 534 contributions. Best streak 23 days.</title>
 <defs>
 <linearGradient id="card" x2="1" y2="1"><stop stop-color="#030d06"/><stop offset="1" stop-color="#06190d"/></linearGradient>
   <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.22"/></pattern>
@@ -16,14 +16,14 @@ text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monosp
 <path d="M1 16L16 1H999V293L984 308H1Z" stroke="#0f7a3a" stroke-width="1.6" fill="url(#card)" />
 <path d="M13 27V13H27 M960 296h23" stroke="#00ff66" stroke-width="2" fill="none" />
 <text x="30" y="42" font-size="20" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="2.2" >// SIGNAL TELEMETRY</text>
-<text x="970" y="41" font-size="15" fill="#589c72" font-weight="400" text-anchor="end" letter-spacing="1" >52 WEEKS  /  THROUGH 2026-12-29</text>
+<text x="970" y="41" font-size="15" fill="#589c72" font-weight="400" text-anchor="end" letter-spacing="1" >52 WEEKS  /  THROUGH 2026-12-30</text>
 <path d="M28 60H972" stroke="#0f7a3a" stroke-width="1" fill="none" />
 <rect x="28" y="83" width="159" height="86" fill="#0a2414" rx="4" fill-opacity=".55" stroke="#0f7a3a" stroke-opacity=".45"/>
 <text x="42" y="110" font-size="14" fill="#589c72" font-weight="700" text-anchor="start" letter-spacing="0" >CONTRIBUTIONS</text>
-<text x="42" y="150" font-size="32" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="0" >532</text>
+<text x="42" y="150" font-size="32" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="0" >534</text>
 <rect x="201" y="83" width="159" height="86" fill="#0a2414" rx="4" fill-opacity=".55" stroke="#0f7a3a" stroke-opacity=".45"/>
 <text x="215" y="110" font-size="14" fill="#589c72" font-weight="700" text-anchor="start" letter-spacing="0" >ACTIVE DAYS</text>
-<text x="215" y="150" font-size="32" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="0" >186</text>
+<text x="215" y="150" font-size="32" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="0" >187</text>
 <rect x="28" y="184" width="159" height="86" fill="#0a2414" rx="4" fill-opacity=".55" stroke="#0f7a3a" stroke-opacity=".45"/>
 <text x="42" y="211" font-size="14" fill="#589c72" font-weight="700" text-anchor="start" letter-spacing="0" >BEST STREAK</text>
 <text x="42" y="251" font-size="32" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >23d</text>
@@ -40,8 +40,8 @@ text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monosp
 <text x="438" y="178" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >82</text>
 <text x="438" y="267" font-size="15" fill="#589c72" font-weight="400" text-anchor="middle" letter-spacing="0" >T</text>
 <rect x="463" y="152" width="21" height="94" fill="#0a2414" opacity=".45"/>
-<rect x="463" y="203" width="21" height="43" fill="#b6ffd3" fill-opacity=".55"/>
-<text x="473" y="195" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >59</text>
+<rect x="463" y="202" width="21" height="44" fill="#b6ffd3" fill-opacity=".55"/>
+<text x="473" y="194" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >61</text>
 <text x="473" y="267" font-size="15" fill="#589c72" font-weight="400" text-anchor="middle" letter-spacing="0" >W</text>
 <rect x="498" y="152" width="21" height="94" fill="#0a2414" opacity=".45"/>
 <rect x="498" y="195" width="21" height="51" fill="#b6ffd3" fill-opacity=".55"/>
@@ -65,8 +65,8 @@ text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monosp
 <path d="M674 196h294" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
 <path d="M674 171h294" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
 <path d="M674 146h294" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
-<path d="M674.0 246.0L679.8 246.0L685.5 235.6L691.3 246.0L697.1 246.0L702.8 237.7L708.6 192.0L714.4 138.0L720.1 185.8L725.9 158.8L731.6 185.8L737.4 206.5L743.2 212.8L748.9 214.8L754.7 221.1L760.5 216.9L766.2 206.5L772.0 237.7L777.8 212.8L783.5 216.9L789.3 235.6L795.1 229.4L800.8 225.2L806.6 233.5L812.4 225.2L818.1 196.2L823.9 243.9L829.6 235.6L835.4 233.5L841.2 212.8L846.9 208.6L852.7 239.8L858.5 231.5L864.2 235.6L870.0 239.8L875.8 246.0L881.5 241.8L887.3 243.9L893.1 231.5L898.8 221.1L904.6 235.6L910.4 243.9L916.1 246.0L921.9 171.2L927.6 241.8L933.4 241.8L939.2 246.0L944.9 239.8L950.7 241.8L956.5 243.9L962.2 239.8L968.0 221.1V246H674Z" stroke="none" stroke-width="0" fill="url(#waveFill)" />
-<path d="M674.0 246.0L679.8 246.0L685.5 235.6L691.3 246.0L697.1 246.0L702.8 237.7L708.6 192.0L714.4 138.0L720.1 185.8L725.9 158.8L731.6 185.8L737.4 206.5L743.2 212.8L748.9 214.8L754.7 221.1L760.5 216.9L766.2 206.5L772.0 237.7L777.8 212.8L783.5 216.9L789.3 235.6L795.1 229.4L800.8 225.2L806.6 233.5L812.4 225.2L818.1 196.2L823.9 243.9L829.6 235.6L835.4 233.5L841.2 212.8L846.9 208.6L852.7 239.8L858.5 231.5L864.2 235.6L870.0 239.8L875.8 246.0L881.5 241.8L887.3 243.9L893.1 231.5L898.8 221.1L904.6 235.6L910.4 243.9L916.1 246.0L921.9 171.2L927.6 241.8L933.4 241.8L939.2 246.0L944.9 239.8L950.7 241.8L956.5 243.9L962.2 239.8L968.0 221.1" stroke="#00ff66" stroke-width="2.6" fill="none" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="M674.0 246.0L679.8 246.0L685.5 233.1L691.3 246.0L697.1 246.0L702.8 235.7L708.6 140.6L714.4 138.0L720.1 171.4L725.9 138.0L731.6 179.1L737.4 199.7L743.2 204.9L748.9 207.4L754.7 217.7L760.5 197.1L766.2 207.4L772.0 233.1L777.8 207.4L783.5 210.0L789.3 233.1L795.1 225.4L800.8 222.9L806.6 228.0L812.4 220.3L818.1 186.9L823.9 240.9L829.6 235.7L835.4 228.0L841.2 204.9L846.9 202.3L852.7 228.0L858.5 238.3L864.2 233.1L870.0 238.3L875.8 246.0L881.5 240.9L887.3 243.4L893.1 225.4L898.8 217.7L904.6 233.1L910.4 243.4L916.1 246.0L921.9 153.4L927.6 238.3L933.4 243.4L939.2 246.0L944.9 235.7L950.7 243.4L956.5 243.4L962.2 238.3L968.0 210.0V246H674Z" stroke="none" stroke-width="0" fill="url(#waveFill)" />
+<path d="M674.0 246.0L679.8 246.0L685.5 233.1L691.3 246.0L697.1 246.0L702.8 235.7L708.6 140.6L714.4 138.0L720.1 171.4L725.9 138.0L731.6 179.1L737.4 199.7L743.2 204.9L748.9 207.4L754.7 217.7L760.5 197.1L766.2 207.4L772.0 233.1L777.8 207.4L783.5 210.0L789.3 233.1L795.1 225.4L800.8 222.9L806.6 228.0L812.4 220.3L818.1 186.9L823.9 240.9L829.6 235.7L835.4 228.0L841.2 204.9L846.9 202.3L852.7 228.0L858.5 238.3L864.2 233.1L870.0 238.3L875.8 246.0L881.5 240.9L887.3 243.4L893.1 225.4L898.8 217.7L904.6 233.1L910.4 243.4L916.1 246.0L921.9 153.4L927.6 238.3L933.4 243.4L939.2 246.0L944.9 235.7L950.7 243.4L956.5 243.4L962.2 238.3L968.0 210.0" stroke="#00ff66" stroke-width="2.6" fill="none" stroke-linejoin="round" filter="url(#glow)"/>
 <circle cx="714.4" cy="138.0" r="4" fill="#b6ffd3" class="pulse"/>
 <text x="674" y="267" font-size="14" fill="#589c72" font-weight="400" text-anchor="start" letter-spacing="0" >52W AGO</text>
 <text x="972" y="267" font-size="14" fill="#589c72" font-weight="400" text-anchor="end" letter-spacing="0" >NOW</text>
