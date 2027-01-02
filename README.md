@@ -109,4 +109,4 @@
   </picture></a>
 </p>
 
-<p align="center"><sub>Build. Learn. Iterate. &nbsp; / &nbsp; <a href="https://github.com/SagarGupta-30"><img src="./assets/link-handle.svg" height="22" align="middle" alt="@SagarGupta-30" /></a></sub></p>
+<p align="center"><sub> bool Build ; bool Learn ; bool Iterate. &nbsp; / &nbsp; <a href="https://github.com/SagarGupta-30"><img src="./assets/link-handle.svg" height="22" align="middle" alt="@SagarGupta-30" /></a></sub></p>
