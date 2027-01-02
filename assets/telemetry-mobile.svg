@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="512" viewBox="0 0 580 512" role="img" aria-label="52 weeks through 2027-01-02. 550 contributions. Best streak 23 days.">
-<title>52 weeks through 2027-01-02. 550 contributions. Best streak 23 days.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="512" viewBox="0 0 580 512" role="img" aria-label="52 weeks through 2027-01-02. 551 contributions. Best streak 23 days.">
+<title>52 weeks through 2027-01-02. 551 contributions. Best streak 23 days.</title>
 <defs>
 <linearGradient id="card" x2="1" y2="1"><stop stop-color="#030d06"/><stop offset="1" stop-color="#06190d"/></linearGradient>
   <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.22"/></pattern>
@@ -20,10 +20,10 @@ text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monosp
 <path d="M28 60H552" stroke="#0f7a3a" stroke-width="1" fill="none" />
 <rect x="28" y="83" width="253" height="86" fill="#0a2414" rx="4" fill-opacity=".55" stroke="#0f7a3a" stroke-opacity=".45"/>
 <text x="42" y="110" font-size="16" fill="#589c72" font-weight="700" text-anchor="start" letter-spacing="0" >CONTRIBUTIONS</text>
-<text x="42" y="150" font-size="32" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="0" >550</text>
+<text x="42" y="150" font-size="32" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="0" >551</text>
 <rect x="295" y="83" width="253" height="86" fill="#0a2414" rx="4" fill-opacity=".55" stroke="#0f7a3a" stroke-opacity=".45"/>
 <text x="309" y="110" font-size="16" fill="#589c72" font-weight="700" text-anchor="start" letter-spacing="0" >ACTIVE DAYS</text>
-<text x="309" y="150" font-size="32" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="0" >189</text>
+<text x="309" y="150" font-size="32" fill="#b6ffd3" font-weight="700" text-anchor="start" letter-spacing="0" >190</text>
 <rect x="28" y="184" width="253" height="86" fill="#0a2414" rx="4" fill-opacity=".55" stroke="#0f7a3a" stroke-opacity=".45"/>
 <text x="42" y="211" font-size="16" fill="#589c72" font-weight="700" text-anchor="start" letter-spacing="0" >BEST STREAK</text>
 <text x="42" y="251" font-size="32" fill="#eafff1" font-weight="700" text-anchor="start" letter-spacing="0" >23d</text>
@@ -52,8 +52,8 @@ text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monosp
 <text x="159" y="383" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >64</text>
 <text x="159" y="459" font-size="15" fill="#589c72" font-weight="400" text-anchor="middle" letter-spacing="0" >F</text>
 <rect x="179" y="344" width="21" height="94" fill="#0a2414" opacity=".45"/>
-<rect x="179" y="392" width="21" height="46" fill="#b6ffd3" fill-opacity=".55"/>
-<text x="189" y="384" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >63</text>
+<rect x="179" y="391" width="21" height="47" fill="#b6ffd3" fill-opacity=".55"/>
+<text x="189" y="383" font-size="13" fill="#eafff1" font-weight="400" text-anchor="middle" letter-spacing="0" >64</text>
 <text x="189" y="459" font-size="15" fill="#589c72" font-weight="400" text-anchor="middle" letter-spacing="0" >S</text>
 <rect x="210" y="344" width="21" height="94" fill="#0a2414" opacity=".45"/>
 <rect x="210" y="347" width="21" height="91" fill="#00ff66" filter="url(#glow)"/>
@@ -65,8 +65,8 @@ text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monosp
 <path d="M264 388h288" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
 <path d="M264 363h288" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
 <path d="M264 338h288" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
-<path d="M264.0 438.0L269.6 436.0L275.3 430.0L280.9 438.0L286.6 438.0L292.2 424.0L297.9 330.0L303.5 366.0L309.2 356.0L314.8 380.0L320.5 388.0L326.1 394.0L331.8 418.0L337.4 414.0L343.1 416.0L348.7 400.0L354.4 412.0L360.0 408.0L365.6 426.0L371.3 410.0L376.9 424.0L382.6 424.0L388.2 418.0L393.9 422.0L399.5 416.0L405.2 402.0L410.8 432.0L416.5 426.0L422.1 406.0L427.8 408.0L433.4 422.0L439.1 428.0L444.7 430.0L450.4 430.0L456.0 434.0L461.6 436.0L467.3 434.0L472.9 436.0L478.6 410.0L484.2 426.0L489.9 430.0L495.5 438.0L501.2 438.0L506.8 364.0L512.5 432.0L518.1 438.0L523.8 434.0L529.4 432.0L535.1 438.0L540.7 432.0L546.4 434.0L552.0 380.0V438H264Z" stroke="none" stroke-width="0" fill="url(#waveFill)" />
-<path d="M264.0 438.0L269.6 436.0L275.3 430.0L280.9 438.0L286.6 438.0L292.2 424.0L297.9 330.0L303.5 366.0L309.2 356.0L314.8 380.0L320.5 388.0L326.1 394.0L331.8 418.0L337.4 414.0L343.1 416.0L348.7 400.0L354.4 412.0L360.0 408.0L365.6 426.0L371.3 410.0L376.9 424.0L382.6 424.0L388.2 418.0L393.9 422.0L399.5 416.0L405.2 402.0L410.8 432.0L416.5 426.0L422.1 406.0L427.8 408.0L433.4 422.0L439.1 428.0L444.7 430.0L450.4 430.0L456.0 434.0L461.6 436.0L467.3 434.0L472.9 436.0L478.6 410.0L484.2 426.0L489.9 430.0L495.5 438.0L501.2 438.0L506.8 364.0L512.5 432.0L518.1 438.0L523.8 434.0L529.4 432.0L535.1 438.0L540.7 432.0L546.4 434.0L552.0 380.0" stroke="#00ff66" stroke-width="2.6" fill="none" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="M264.0 438.0L269.6 436.0L275.3 430.0L280.9 438.0L286.6 438.0L292.2 424.0L297.9 330.0L303.5 366.0L309.2 356.0L314.8 380.0L320.5 388.0L326.1 394.0L331.8 418.0L337.4 414.0L343.1 416.0L348.7 400.0L354.4 412.0L360.0 408.0L365.6 426.0L371.3 410.0L376.9 424.0L382.6 424.0L388.2 418.0L393.9 422.0L399.5 416.0L405.2 402.0L410.8 432.0L416.5 426.0L422.1 406.0L427.8 408.0L433.4 422.0L439.1 428.0L444.7 430.0L450.4 430.0L456.0 434.0L461.6 436.0L467.3 434.0L472.9 436.0L478.6 410.0L484.2 426.0L489.9 430.0L495.5 438.0L501.2 438.0L506.8 364.0L512.5 432.0L518.1 438.0L523.8 434.0L529.4 432.0L535.1 438.0L540.7 432.0L546.4 434.0L552.0 378.0V438H264Z" stroke="none" stroke-width="0" fill="url(#waveFill)" />
+<path d="M264.0 438.0L269.6 436.0L275.3 430.0L280.9 438.0L286.6 438.0L292.2 424.0L297.9 330.0L303.5 366.0L309.2 356.0L314.8 380.0L320.5 388.0L326.1 394.0L331.8 418.0L337.4 414.0L343.1 416.0L348.7 400.0L354.4 412.0L360.0 408.0L365.6 426.0L371.3 410.0L376.9 424.0L382.6 424.0L388.2 418.0L393.9 422.0L399.5 416.0L405.2 402.0L410.8 432.0L416.5 426.0L422.1 406.0L427.8 408.0L433.4 422.0L439.1 428.0L444.7 430.0L450.4 430.0L456.0 434.0L461.6 436.0L467.3 434.0L472.9 436.0L478.6 410.0L484.2 426.0L489.9 430.0L495.5 438.0L501.2 438.0L506.8 364.0L512.5 432.0L518.1 438.0L523.8 434.0L529.4 432.0L535.1 438.0L540.7 432.0L546.4 434.0L552.0 378.0" stroke="#00ff66" stroke-width="2.6" fill="none" stroke-linejoin="round" filter="url(#glow)"/>
 <circle cx="297.9" cy="330.0" r="4" fill="#b6ffd3" class="pulse"/>
 <text x="264" y="459" font-size="14" fill="#589c72" font-weight="400" text-anchor="start" letter-spacing="0" >52W AGO</text>
 <text x="552" y="459" font-size="14" fill="#589c72" font-weight="400" text-anchor="end" letter-spacing="0" >NOW</text>
