@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="309" viewBox="0 0 1000 309" role="img" aria-label="52 weeks through 2027-01-01. 550 contributions. Best streak 23 days.">
-<title>52 weeks through 2027-01-01. 550 contributions. Best streak 23 days.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="309" viewBox="0 0 1000 309" role="img" aria-label="52 weeks through 2027-01-02. 550 contributions. Best streak 23 days.">
+<title>52 weeks through 2027-01-02. 550 contributions. Best streak 23 days.</title>
 <defs>
 <linearGradient id="card" x2="1" y2="1"><stop stop-color="#030d06"/><stop offset="1" stop-color="#06190d"/></linearGradient>
   <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.22"/></pattern>
@@ -16,7 +16,7 @@ text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monosp
 <path d="M1 16L16 1H999V293L984 308H1Z" stroke="#0f7a3a" stroke-width="1.6" fill="url(#card)" />
 <path d="M13 27V13H27 M960 296h23" stroke="#00ff66" stroke-width="2" fill="none" />
 <text x="30" y="42" font-size="20" fill="#00ff66" font-weight="700" text-anchor="start" letter-spacing="2.2" >// SIGNAL TELEMETRY</text>
-<text x="970" y="41" font-size="15" fill="#589c72" font-weight="400" text-anchor="end" letter-spacing="1" >52 WEEKS  /  THROUGH 2027-01-01</text>
+<text x="970" y="41" font-size="15" fill="#589c72" font-weight="400" text-anchor="end" letter-spacing="1" >52 WEEKS  /  THROUGH 2027-01-02</text>
 <path d="M28 60H972" stroke="#0f7a3a" stroke-width="1" fill="none" />
 <rect x="28" y="83" width="159" height="86" fill="#0a2414" rx="4" fill-opacity=".55" stroke="#0f7a3a" stroke-opacity=".45"/>
 <text x="42" y="110" font-size="14" fill="#589c72" font-weight="700" text-anchor="start" letter-spacing="0" >CONTRIBUTIONS</text>
@@ -65,8 +65,8 @@ text {font-family:Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monosp
 <path d="M674 196h294" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
 <path d="M674 171h294" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
 <path d="M674 146h294" stroke="#0f7a3a" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity=".72"/>
-<path d="M674.0 246.0L679.8 246.0L685.5 234.8L691.3 246.0L697.1 246.0L702.8 237.0L708.6 138.0L714.4 144.8L720.1 165.0L725.9 171.8L731.6 192.0L737.4 194.2L743.2 223.5L748.9 219.0L754.7 223.5L760.5 201.0L766.2 214.5L772.0 230.2L777.8 214.5L783.5 214.5L789.3 237.0L795.1 225.8L800.8 221.2L806.6 234.8L812.4 228.0L818.1 192.0L823.9 241.5L829.6 232.5L835.4 219.0L841.2 201.0L846.9 228.0L852.7 234.8L858.5 237.0L864.2 237.0L870.0 241.5L875.8 246.0L881.5 241.5L887.3 241.5L893.1 216.8L898.8 232.5L904.6 237.0L910.4 243.8L916.1 246.0L921.9 162.8L927.6 239.2L933.4 246.0L939.2 243.8L944.9 237.0L950.7 246.0L956.5 241.5L962.2 241.5L968.0 178.5V246H674Z" stroke="none" stroke-width="0" fill="url(#waveFill)" />
-<path d="M674.0 246.0L679.8 246.0L685.5 234.8L691.3 246.0L697.1 246.0L702.8 237.0L708.6 138.0L714.4 144.8L720.1 165.0L725.9 171.8L731.6 192.0L737.4 194.2L743.2 223.5L748.9 219.0L754.7 223.5L760.5 201.0L766.2 214.5L772.0 230.2L777.8 214.5L783.5 214.5L789.3 237.0L795.1 225.8L800.8 221.2L806.6 234.8L812.4 228.0L818.1 192.0L823.9 241.5L829.6 232.5L835.4 219.0L841.2 201.0L846.9 228.0L852.7 234.8L858.5 237.0L864.2 237.0L870.0 241.5L875.8 246.0L881.5 241.5L887.3 241.5L893.1 216.8L898.8 232.5L904.6 237.0L910.4 243.8L916.1 246.0L921.9 162.8L927.6 239.2L933.4 246.0L939.2 243.8L944.9 237.0L950.7 246.0L956.5 241.5L962.2 241.5L968.0 178.5" stroke="#00ff66" stroke-width="2.6" fill="none" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="M674.0 246.0L679.8 244.0L685.5 238.0L691.3 246.0L697.1 246.0L702.8 232.0L708.6 138.0L714.4 174.0L720.1 164.0L725.9 188.0L731.6 196.0L737.4 202.0L743.2 226.0L748.9 222.0L754.7 224.0L760.5 208.0L766.2 220.0L772.0 216.0L777.8 234.0L783.5 218.0L789.3 232.0L795.1 232.0L800.8 226.0L806.6 230.0L812.4 224.0L818.1 210.0L823.9 240.0L829.6 234.0L835.4 214.0L841.2 216.0L846.9 230.0L852.7 236.0L858.5 238.0L864.2 238.0L870.0 242.0L875.8 244.0L881.5 242.0L887.3 244.0L893.1 218.0L898.8 234.0L904.6 238.0L910.4 246.0L916.1 246.0L921.9 172.0L927.6 240.0L933.4 246.0L939.2 242.0L944.9 240.0L950.7 246.0L956.5 240.0L962.2 242.0L968.0 188.0V246H674Z" stroke="none" stroke-width="0" fill="url(#waveFill)" />
+<path d="M674.0 246.0L679.8 244.0L685.5 238.0L691.3 246.0L697.1 246.0L702.8 232.0L708.6 138.0L714.4 174.0L720.1 164.0L725.9 188.0L731.6 196.0L737.4 202.0L743.2 226.0L748.9 222.0L754.7 224.0L760.5 208.0L766.2 220.0L772.0 216.0L777.8 234.0L783.5 218.0L789.3 232.0L795.1 232.0L800.8 226.0L806.6 230.0L812.4 224.0L818.1 210.0L823.9 240.0L829.6 234.0L835.4 214.0L841.2 216.0L846.9 230.0L852.7 236.0L858.5 238.0L864.2 238.0L870.0 242.0L875.8 244.0L881.5 242.0L887.3 244.0L893.1 218.0L898.8 234.0L904.6 238.0L910.4 246.0L916.1 246.0L921.9 172.0L927.6 240.0L933.4 246.0L939.2 242.0L944.9 240.0L950.7 246.0L956.5 240.0L962.2 242.0L968.0 188.0" stroke="#00ff66" stroke-width="2.6" fill="none" stroke-linejoin="round" filter="url(#glow)"/>
 <circle cx="708.6" cy="138.0" r="4" fill="#b6ffd3" class="pulse"/>
 <text x="674" y="267" font-size="14" fill="#589c72" font-weight="400" text-anchor="start" letter-spacing="0" >52W AGO</text>
 <text x="972" y="267" font-size="14" fill="#589c72" font-weight="400" text-anchor="end" letter-spacing="0" >NOW</text>
